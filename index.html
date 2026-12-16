@@ -12,11 +12,18 @@
       href="./images/favicon-32x32.png"
     />
     <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.css">
-  <script type="importmap">
-		{"imports": {"leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.js"}}
-	</script>
-  <script type="module" src="./js/main.js" defer></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.css"
+    />
+    <script type="importmap">
+      {
+        "imports": {
+          "leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.js"
+        }
+      }
+    </script>
+    <script type="module" src="./js/main.js" defer></script>
 
     <title>IP Address Tracker</title>
 
@@ -40,11 +47,33 @@
         </button>
       </div>
     </div>
+    <div class="location-wrapper">
+      <div class="location">
+        <div>
+          <h5>IP Address</h5>
+          <br />
+          <h2></h2>
+        </div>
+        <div>
+          <h5>Location</h5>
+          <br />
+          <h2></h2>
+        </div>
+        <div>
+          <h5>Timezone</h5>
+          <br />
+          <h2></h2>
+        </div>
+        <!-- add offset value dynamically using the API -->
+        <div>
+          <h5>ISP</h5>
+          <br />
+          <h2></h2>
+        </div>
+      </div>
 
-    IP Address Location Timezone UTC
-    <!-- add offset value dynamically using the API -->
-    ISP
-    <div id="map"></div>
+      <div id="map"></div>
+    </div>
 
     <div class="attribution">
       Challenge by

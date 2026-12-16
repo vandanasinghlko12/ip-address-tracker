@@ -47,9 +47,43 @@
   cursor: pointer;
 }
 
-#map{
-    height: 400px;
-    width:100%;
+#map {
+  height: 400px;
+  width: 100%;
+}
+
+.location-wrapper {
+  position: relative;
+}
+
+.location {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background-color: white;
+  padding: 30px;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-sizing: border-box;
+  position: absolute;
+  top: -60px;
+  left: 25px;
+  right: 25px;
+  z-index: 500;
+  width: 70%;
+  height: 120px;
+}
+
+.location div {
+  padding: 0 20px;
+  border-right: 1px solid #ddd;
+}
+
+.location > div:last-child {
+  border-right: none;
+}
+
+.location div h5 {
+  color: hsl(0, 0%, 59%);
 }
 
 .attribution {
