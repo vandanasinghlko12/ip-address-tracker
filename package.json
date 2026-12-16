@@ -1,0 +1,24 @@
+{
+  "name": "ip-address-tracker-master",
+  "version": "1.0.0",
+  "description": "![Design preview for the IP address tracker coding challenge](./design/desktop-preview.jpg)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vandanasinghlko12/ip-address-tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/vandanasinghlko12/ip-address-tracker/issues"
+  },
+  "homepage": "https://github.com/vandanasinghlko12/ip-address-tracker#readme",
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  }
+}
