@@ -1,6 +1,7 @@
 import { LeafletMap, TileLayer, Marker } from "leaflet";
 import { getGeoLocation } from "./api.js";
 import { displayGeoLocation } from "./display.js";
+
 const map = new LeafletMap("map").setView([51.505, -0.09], 13);
 new TileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 19,
@@ -8,7 +9,7 @@ new TileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
 }).addTo(map);
 const marker = new Marker([51.5, -0.09]).addTo(map);
-marker.bindPopup("<b>Hello world!</b><br>I am a popup.").openPopup();
+marker.bindPopup("<b>Hii </b><br>I am here.").openPopup();
 
 async function main() {
 
@@ -20,6 +21,11 @@ async function main() {
     const inputValue =inputField.value;
     const geolocation=await getGeoLocation(inputValue);
     displayGeoLocation(geolocation);
+   const latitude =geolocation.location.lat;
+   const longitude=geolocation.location.lng;
+   map.setView([latitude,longitude],13);
+   marker.setLatLng([latitude,longitude])
+
   })
      
   // const geolocation=await getGeoLocation();
