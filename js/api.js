@@ -1,6 +1,6 @@
-export async function getGeoLocation() {
+export async function getGeoLocation(ipAddress) {
   const url =
-    "https://geo.ipify.org/api/v2/country?apiKey=at_yACRsu8DXPI0rvCWcOUGwsaY8yTqI&ipAddress=8.8.8.8";
+    `https://geo.ipify.org/api/v2/country?apiKey=at_yACRsu8DXPI0rvCWcOUGwsaY8yTqI&ipAddress=${ipAddress}`;
   try {
     const response = await fetch(url);
 
