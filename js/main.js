@@ -1,6 +1,7 @@
 import { LeafletMap, TileLayer, Marker } from "leaflet";
 import { getGeoLocation } from "./api.js";
 import { displayGeoLocation } from "./display.js";
+import { validateIp } from "./validation.js";
 
 const map = new LeafletMap("map").setView([51.505, -0.09], 13);
 new TileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -18,6 +19,9 @@ async function main() {
 
  
   buttonField.addEventListener("click",async()=>{
+    if(!validateIp(inputField)){
+      return
+    }
     const inputValue =inputField.value;
     const geolocation=await getGeoLocation(inputValue);
     displayGeoLocation(geolocation);

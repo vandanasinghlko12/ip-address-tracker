@@ -40,7 +40,8 @@
         <input
           type="text"
           id="inp"
-          placeholder=" Search for any IP address or domain"
+          pattern="(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])\.(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])\.(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])\.(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])"
+            required placeholder=" Search for any IP address or domain"
         />
         <button type="button" id="btn">
           <img src="./images/icon-arrow.svg" alt="arrow" />
@@ -64,7 +65,7 @@
           <br />
           <h2 id="timezone"></h2>
         </div>
-         <div>
+        <div>
           <h5>ISP</h5>
           <br />
           <h2 id="isp"></h2>
