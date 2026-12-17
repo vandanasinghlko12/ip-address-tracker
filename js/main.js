@@ -3,6 +3,7 @@ import { getGeoLocation } from "./api.js";
 import { displayGeoLocation } from "./display.js";
 import { validateIp } from "./validation.js";
 
+//  Displaying the map on page
 const map = new LeafletMap("map").setView([51.505, -0.09], 13);
 new TileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 19,
@@ -17,12 +18,15 @@ async function main() {
   const inputField=document.getElementById("inp");
   const buttonField=document.getElementById("btn");
 
- 
+ // EventListener on button after adding the input
   buttonField.addEventListener("click",async()=>{
+    // Validating the input
     if(!validateIp(inputField)){
       return
     }
+    
     const inputValue =inputField.value;
+    // calling getGeoLocation async function 
     const geolocation=await getGeoLocation(inputValue);
     displayGeoLocation(geolocation);
    const latitude =geolocation.location.lat;

@@ -1,3 +1,4 @@
+// fetching the data from API by ipify
 export async function getGeoLocation(ipAddress) {
   const url =
     `https://geo.ipify.org/api/v2/country,city?apiKey=at_yACRsu8DXPI0rvCWcOUGwsaY8yTqI&ipAddress=${ipAddress}`;

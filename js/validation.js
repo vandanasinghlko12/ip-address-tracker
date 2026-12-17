@@ -1,3 +1,4 @@
+// function for validating the user input
 export function validateIp(inputField){
     if(inputField.validity.valueMissing){
         alert("Please provide an IP Address");
