@@ -18,9 +18,9 @@ async function main() {
   const inputField=document.getElementById("inp");
   const buttonField=document.getElementById("btn");
 
- // EventListener on button after adding the input
+// Add a click event listener to the button to handle the search after the user enters an IP address.
   buttonField.addEventListener("click",async()=>{
-    // Validating the input
+    // Validating the user input
     if(!validateIp(inputField)){
       return
     }
