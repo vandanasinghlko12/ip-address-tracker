@@ -25,6 +25,42 @@ Vandana Singh
 
 6. The application will open in your default browser.
 
+
+## Project Overview
+
+The IP Address Tracker is a web application that allows users to search for an IP address and view its geographical information. It displays details such as IP address, location, country, region, and timezone. It also shows the corresponding location on an interactive map using Leaflet.
+
+The application uses the IPify API to retrieve IP address and geolocation data dynamically based on user input.
+
+
+## Features
+
+- Search for an IP address to retrieve its geolocation information.
+- Display IP address details, including country, region, and timezone.
+- Show the geographical location on an interactive map using Leaflet.
+- Update location details and map marker dynamically based on user input.
+- Responsive design for desktop and mobile devices.
+- Input validation to handle invalid IP addresses.
+
+
+## Technologies Used
+
+- **HTML5** – Used to structure the application.
+- **CSS3** – Used for styling and responsive layout.
+- **JavaScript (ES6+)** – Used to implement application logic, API integration, and dynamic content updates.
+- **IPify API** – Used to retrieve IP address and geolocation information.
+- **Leaflet.js** – Used to display the geographical location on an interactive map.
+- **Git & GitHub** – Used for version control and project hosting.
+
+## Screenshots
+### Desktop View
+![IP Address Tracker Desktop View](./design/desktop-design.jpg)
+### Mobile View
+![IP Address Tracker Mobile View](./design/mobile-design.jpg)
+
+
+
+
 # Reflection Questions
 
 ## Write a 200-300 word reflection discussing your development process, challenges faced, solutions implemented, and potential improvements.
