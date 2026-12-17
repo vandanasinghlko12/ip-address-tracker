@@ -1,20 +1,23 @@
 ## Author
-Vandana Singh
 
+Vandana Singh
 
 ## How to Run the Project
 
 1. Clone this repository:
+
    ```bash
    git clone https://github.com/vandanasinghlko12/ip-address-tracker.git
    ```
 
 2. Navigate to the project directory:
+
    ```bash
    cd ip-address-tracker-master
    ```
 
 3. Open the project in Visual Studio Code:
+
    ```bash
    code .
    ```
@@ -25,13 +28,11 @@ Vandana Singh
 
 6. The application will open in your default browser.
 
-
 ## Project Overview
 
 The IP Address Tracker is a web application that allows users to search for an IP address and view its geographical information. It displays details such as IP address, location, country, region, and timezone. It also shows the corresponding location on an interactive map using Leaflet.
 
 The application uses the IPify API to retrieve IP address and geolocation data dynamically based on user input.
-
 
 ## Features
 
@@ -41,7 +42,6 @@ The application uses the IPify API to retrieve IP address and geolocation data d
 - Update location details and map marker dynamically based on user input.
 - Responsive design for desktop and mobile devices.
 - Input validation to handle invalid IP addresses.
-
 
 ## Technologies Used
 
@@ -53,13 +53,14 @@ The application uses the IPify API to retrieve IP address and geolocation data d
 - **Git & GitHub** – Used for version control and project hosting.
 
 ## Screenshots
+
 ### Desktop View
+
 ![IP Address Tracker Desktop View](./design/desktop-design.jpg)
+
 ### Mobile View
+
 ![IP Address Tracker Mobile View](./design/mobile-design.jpg)
-
-
-
 
 # Reflection Questions
 
@@ -73,4 +74,3 @@ To keep my code organized and maintainable, I created separate JavaScript files 
 During development, I faced two major challenges. First, my API subscription had expired, which prevented me from fetching data. I resolved this issue by creating a new account to obtain a working API key. Second, I was getting fixed data instead of dynamically updated information because some values were hardcoded in my code. After a lot of debugging and research, I identified the issue and corrected the implementation to display dynamic data based on user input.
 
 Overall, this project strengthened my understanding of API integration, JavaScript modules, asynchronous programming, and debugging. In the future, I would like to improve the application by adding better error handling and further enhancing its responsiveness and accessibility.
-

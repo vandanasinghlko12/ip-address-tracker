@@ -14,31 +14,28 @@ const marker = new Marker([51.5, -0.09]).addTo(map);
 marker.bindPopup("<b>Hii </b><br>I am here.").openPopup();
 
 async function main() {
+  const inputField = document.getElementById("inp");
+  const buttonField = document.getElementById("btn");
 
-  const inputField=document.getElementById("inp");
-  const buttonField=document.getElementById("btn");
-
-// Add a click event listener to the button to handle the search after the user enters an IP address.
-  buttonField.addEventListener("click",async()=>{
+  // Add a click event listener to the button to handle the search after the user enters an IP address.
+  buttonField.addEventListener("click", async () => {
     // Validating the user input
-    if(!validateIp(inputField)){
-      return
+    if (!validateIp(inputField)) {
+      return;
     }
-    
-    const inputValue =inputField.value;
-    // calling getGeoLocation async function 
-    const geolocation=await getGeoLocation(inputValue);
-    displayGeoLocation(geolocation);
-   const latitude =geolocation.location.lat;
-   const longitude=geolocation.location.lng;
-   map.setView([latitude,longitude],13);
-   marker.setLatLng([latitude,longitude])
 
-  })
-     
+    const inputValue = inputField.value;
+    // calling getGeoLocation async function
+    const geolocation = await getGeoLocation(inputValue);
+    displayGeoLocation(geolocation);
+    const latitude = geolocation.location.lat;
+    const longitude = geolocation.location.lng;
+    map.setView([latitude, longitude], 13);
+    marker.setLatLng([latitude, longitude]);
+  });
+
   // const geolocation=await getGeoLocation();
   // console.log(geolocation);
-  
 }
 
 main();

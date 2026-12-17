@@ -94,7 +94,7 @@
   color: hsl(228, 45%, 44%);
 }
 
-@media(max-width:375px){
+@media (max-width: 375px) {
   .container {
     height: 275px;
     padding: 20px;
@@ -141,6 +141,4 @@
   #map {
     height: 500px;
   }
-
-
 }
