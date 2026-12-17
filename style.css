@@ -93,3 +93,54 @@
 .attribution a {
   color: hsl(228, 45%, 44%);
 }
+
+@media(max-width:375px){
+  .container {
+    height: 275px;
+    padding: 20px;
+    justify-content: flex-start;
+    background-image: url(./images/pattern-bg-mobile.png);
+  }
+
+  .container h1 {
+    font-size: 24px;
+  }
+
+  .wrapper {
+    width: 100%;
+  }
+
+  .wrapper input,
+  .wrapper button {
+    height: 54px;
+  }
+
+  .location {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: calc(100% - 40px);
+    height: auto;
+    top: -123px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    padding: 20px;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .location div {
+    border-right: none;
+    padding: 5px 0;
+  }
+
+  .location div h2 {
+    font-size: 18px;
+  }
+
+  #map {
+    height: 500px;
+  }
+
+
+}
