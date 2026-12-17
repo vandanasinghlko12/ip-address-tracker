@@ -27,6 +27,7 @@ async function main() {
     const inputValue = inputField.value;
     // calling getGeoLocation async function
     const geolocation = await getGeoLocation(inputValue);
+    inputField.value = ""; 
     displayGeoLocation(geolocation);
     const latitude = geolocation.location.lat;
     const longitude = geolocation.location.lng;
