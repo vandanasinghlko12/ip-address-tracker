@@ -2,6 +2,7 @@ import { LeafletMap, TileLayer, Marker } from "leaflet";
 import { getGeoLocation } from "./api.js";
 import { displayGeoLocation } from "./display.js";
 import { validateIp } from "./validation.js";
+import { getPublicIp } from "./api.js";
 
 //  Displaying the map on page
 const map = new LeafletMap("map").setView([51.505, -0.09], 13);
@@ -14,6 +15,33 @@ const marker = new Marker([51.5, -0.09]).addTo(map);
 marker.bindPopup("<b>Hii </b><br>I am here.").openPopup();
 
 async function main() {
+  const ip = await getPublicIp();
+
+  // Get location information using that IP
+  const geolocation = await getGeoLocation(ip);
+
+  // Display location information
+  displayGeoLocation(geolocation);
+
+  // To access the current location by using inbuilt browser geographic api
+  navigator.geolocation.getCurrentPosition(
+    (position) => {
+      const latitude = position.coords.latitude;
+      const longitude = position.coords.longitude;
+
+      // Display your current location
+      map.setView([latitude, longitude], 13);
+
+      // Place marker on your current location
+      marker.setLatLng([latitude, longitude]);
+
+      console.log("Latitude:", latitude);
+      console.log("Longitude:", longitude);
+    },
+    (error) => {
+      console.log("Location error:", error.message);
+    },
+  );
   const inputField = document.getElementById("inp");
   const buttonField = document.getElementById("btn");
 
@@ -27,7 +55,7 @@ async function main() {
     const inputValue = inputField.value;
     // calling getGeoLocation async function
     const geolocation = await getGeoLocation(inputValue);
-    inputField.value = ""; 
+    inputField.value = "";
     displayGeoLocation(geolocation);
     const latitude = geolocation.location.lat;
     const longitude = geolocation.location.lng;
